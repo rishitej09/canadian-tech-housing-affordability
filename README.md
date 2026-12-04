@@ -173,7 +173,7 @@ pip install -r requirements.txt
 
 ### 3. Run the Interactive Dashboard Locally
 ```bash
-streamlit run demo/app.py
+streamlit run ./src/dashboardv3.py
 ```
 *(Or access the deployed version directly at [canadian-tech-housing-affordability.streamlit.app](https://canadian-tech-housing-affordability.streamlit.app/))*
 
