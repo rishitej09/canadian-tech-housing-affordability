@@ -193,11 +193,12 @@ streamlit run ./src/dashboardv3.py
 **Course:** `DAMO-699-1: Fall 2026 Capstone Project` — Master of Data Analytics  
 **Instructor:** Professor Bilal Eltoufaili  
 
-* **Rishi Tej Ramavath**
+* **Guillermo Reina**
 * **Nisarg Patel**
 * **Manuel Quintero**
 * **Manraj Singh**
-* **Guillermo Reina**
+* **Rishi Tej Ramavath** 
+* ****
 
 ---
 
