@@ -20,7 +20,7 @@
 
 Canada's economic and innovation growth is heavily supported by skilled STEM and data professionals, with **Toronto (#3)**, **Vancouver (#9)**, and **Montréal (#11)** ranking among North America's leading technology talent markets (CBRE, 2026). However, for immigrating and relocating professionals, evaluating job opportunities by advertised salary alone is insufficient without accounting for local rental housing conditions.
 
-This Master of Data Analytics Capstone Project (**DAMO-699-1**) investigates how advertised salaries align with rental housing costs across **Toronto**, **Vancouver**, and **Montréal** for three core data occupations:
+This Master of Data Analytics Capstone Project investigates how advertised salaries align with rental housing costs across **Toronto**, **Vancouver**, and **Montréal** for three core data occupations:
 * **Data Analyst**
 * **Data Scientist**
 * **Data Engineer**
